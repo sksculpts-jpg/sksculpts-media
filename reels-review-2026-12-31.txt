@@ -1,0 +1,148 @@
+SK SCULPTS – రీల్స్ రివ్యూ – 31 డిసెంబర్ 2026 (గురువారం)
+Review window: 31-12-2026, 00:00–23:30 IST | Run time: 11:28 PM IST
+=====================================================================
+
+1) ఈరోజు సారాంశం / TODAY IN ONE LOOK
+---------------------------------------------------------------------
+- ఈరోజు (31 Dec) Instagram, Facebook, YouTube లో కొత్త రీల్/పోస్ట్ ఏదీ కనిపించలేదు.
+  No reel or post was found published today on @sksculpts (Instagram), the Facebook page or YouTube Shorts.
+  * Metricool planner: no post was scheduled for 31 Dec at all.
+  * Metricool analytics: last reel on Instagram = 30 Dec, 3:11 PM (Kanaka Durgamma gratitude reel).
+  * CAUTION: Metricool's daily stats had not yet synced 31 Dec when this ran (no 31-Dec row in the
+    account evolution data). If you posted something manually from the Instagram app today,
+    it is not in this report – tomorrow night's review will pick it up.
+- So there is no "best / weakest post of today". Below is the review of the LAST 7 DAYS
+  (24–30 Dec) so the lessons are still useful for New Year posts.
+
+2) ⚠️ PROBLEMS FOUND (need your action)
+---------------------------------------------------------------------
+a) Metricool "account limit" error:
+   The reel "మా speciality మా designలే" scheduled for 30 Dec 7:05 AM shows status ERROR on
+   Instagram, Facebook AND YouTube with the message "You have reached your Metricool account limit."
+   (The reel did appear on Instagram and Facebook at ~7:07 AM, but YouTube Short was NOT found
+   in YouTube data for 24–30 Dec.) → Future auto-posts from Metricool may fail.
+   Please open Metricool → Billing/Plan and check the plan's monthly post limit or connected-profile limit.
+b) Windsor.ai data is paused:
+   Windsor says the Free plan allows 1 connected account but 3 are connected
+   (Instagram, Facebook page, YouTube). Reads are blocked until 2 are disconnected or the plan is upgraded
+   (Windsor.ai → Plan & accounts). This review used Metricool analytics instead.
+c) No posts are scheduled for 1 January 2027 (New Year's Day) – next 24 hours are empty.
+   New Year is a big day for reach and wishes. Consider scheduling a New Year wish reel
+   (ideas in section 7). Nothing was created or changed by this review.
+
+3) NUMBERS – Instagram reels, last 7 days (Metricool)
+---------------------------------------------------------------------
+Date / time (IST)   | Reel                              | Views | Reach | Likes | Cmts | Shares | Saves | Avg watch | 3-s skip
+--------------------+-----------------------------------+-------+-------+-------+------+--------+-------+-----------+---------
+26 Dec, 2:04 PM     | Vizag Green Steel memento         |   268 |   213 |     2 |    0 |      0 |     0 |   8.7 s   | 62.4 %
+28 Dec, 7:19 PM     | Behind Every Sculpture (process)  | 1,476 | 1,214 |    14 |    0 |      2 |     3 |   8.1 s   | 55.1 %
+29 Dec, 7:31 PM     | (no caption) reel                 | 2,059 | 1,704 |    63 |    0 |     12 |    11 |   7.3 s   | 51.8 %
+30 Dec, 7:07 AM     | మా speciality మా designలే          |   331 |   250 |     2 |    0 |      0 |     0 |   8.1 s   | 69.8 %
+30 Dec, 3:11 PM     | Kanaka Durgamma gratitude         |   334 |   284 |     2 |    0 |      0 |     0 |   4.3 s   | 66.7 %
+--------------------+-----------------------------------+-------+-------+-------+------+--------+-------+-----------+---------
+7-day average       | 5 reels                           |   894 |   733 |  16.6 |    0 |    2.8 |   2.8 |   7.3 s   | 61.2 %
+
+Feed post: 25 Dec Christmas wish image – reach 24, likes 3, comments 0.
+Video length: Metricool did not return reel duration, so length-vs-watch-time is judged against the plan
+(10 s product reel / 30 s reel).
+
+Facebook reels (Metricool, low numbers):
+30 Dec 3:11 PM Kanaka Durgamma – 128 views, 1 like, avg watch ~2 s
+30 Dec 7:07 AM మా speciality – 124 views, 0 likes, avg watch ~2 s
+28 Dec 7:19 PM Behind Every Sculpture – 1 view
+26 Dec 2:04 PM Vizag memento – 150 views, avg watch ~1 s
+YouTube Shorts: no videos found published 24–30 Dec.
+
+Followers (Instagram): 1,825 (24 Dec) → 1,848 (29 Dec). Biggest day: 29 Dec, +90 gained / −16 lost
+(same day as the best reel). 30 Dec: +25 gained. Account reach: 28 Dec 1,078 → 29 Dec 1,655 → 30 Dec 631.
+
+4) BEST & WEAKEST OF THE WEEK
+---------------------------------------------------------------------
+BEST: 29 Dec, 7:31 PM reel – 2,059 views (2.3× the week average), 63 likes, 12 shares, 11 saves,
+lowest skip rate (51.8 %), so its opening held viewers best. Same day had the biggest follower
+jump (+90). Evening slot. Shares + saves = people are sending it to family – exactly what we want.
+
+WEAKEST: 30 Dec, 3:11 PM Kanaka Durgamma gratitude reel – 334 views, avg watch only 4.3 s
+(lowest of the week, 41 % below the 7.3 s average), skip 66.7 %. Gratitude/handing-over reels
+hold attention less than sculpture-reveal reels, and it went out in the afternoon (weak slot).
+Close second: 30 Dec 7:07 AM "మా speciality" – highest skip rate of the week (69.8 %).
+
+5) PROS (what worked) – with numbers
+---------------------------------------------------------------------
++ Evening 7–8 PM slot: the two evening reels (28, 29 Dec) averaged 1,768 views vs 311 for the
+  three morning/afternoon reels – about 5.7× more.
++ Lower skip on evening reels: 51.8–55.1 % vs 62.4–69.8 % for the others.
++ Process / making content works: "Behind Every Sculpture" got 1,476 views + 3 saves.
++ Shares and saves are growing on strong reels (12 shares, 11 saves on 29 Dec).
++ Average watch time is steady around 8 s – a 10 s product reel can be watched almost fully.
+
+6) CONS (what didn't work) – with numbers
+---------------------------------------------------------------------
+- 0 comments on all 5 reels this week → no buyer questions to follow up. Captions mostly did not
+  end with a clear question.
+- Hooks are weak on 3 of 5 reels: skip rate above 60 % (62.4 %, 69.8 %, 66.7 %).
+- Two reels on 30 Dec (7 AM + 3 PM) both underperformed (~330 views each); the second may have
+  competed with the first.
+- 30 s reels lose most viewers: avg watch ~7–8 s means most people leave before second 10.
+- Facebook reels get almost no watch time (1–2 s) – same video, but FB audience is not stopping.
+- House-rule gaps in past captions:
+  * 28 Dec "Behind Every Sculpture" caption was English-only (Telugu first is the rule),
+    and used "📞" call icon instead of "WhatsApp".
+  * 30 Dec "మా speciality" had Telugu + English only (no Hindi, Marathi, Tamil, Kannada lines)
+    and no closing question.
+  * 26 Dec Vizag memento had no Marathi / Kannada lines and no closing question.
+- Metricool account-limit errors (see section 2) – risk of missed posts.
+
+7) CHANGES MADE TO TOMORROW'S POSTS
+---------------------------------------------------------------------
+NONE. Metricool shows no posts scheduled for the next 24 hours (1 Jan 2027), so there was nothing
+to improve. No media, timing, posts or comments were changed.
+
+8) BUYER COMMENTS TO FOLLOW UP
+---------------------------------------------------------------------
+None – Instagram shows 0 comments on all reels from 24–30 Dec. No buying-intent comments found.
+(Check Instagram DMs manually – DMs are not visible to this review.)
+
+9) IDEAS FOR THE NEXT REELS
+---------------------------------------------------------------------
+Timing
+- Keep the main reel at 7–8 PM IST. Use the 9 AM slot only for a 10 s product reel.
+- Do not post two reels on the same topic on the same day.
+
+Hook (first 2–3 seconds)
+- Open on the finished sculpture's FACE close-up or the "reveal" (cloth lifting / light hitting it),
+  not on people standing or a logo.
+- On-screen Telugu text in the first second, e.g.:
+  "కొత్త సంవత్సరం – ఇంట్లోకి దేవుని ఆశీస్సు 🙏"
+  "ఈ విగ్రహం ఎలా తయారైందో చూడండి 👀"
+  "మీ కంపెనీ ఈవెంట్‌కి ఇలాంటి మొమెంటో కావాలా?"
+- For gratitude/VIP reels: start with the sculpture of Ammavaru, then cut to the handing-over.
+
+Length
+- 10–12 s for product reels (avg watch is ~8 s). Keep 30 s reels only for process/story, with a
+  new visual every 2–3 s and the best shot in the first 3 s.
+
+Music
+- Soft devotional instrumental (nadaswaram / veena / temple bells) for idols; upbeat trending
+  Telugu instrumental for corporate mementos. Start music on the first frame.
+
+Caption style (house rules)
+- Telugu first → English → Hindi → Marathi → Tamil → Kannada (one short line each).
+- 📍 Opp. Sri Padmavathi Ammavari Temple, Tiruchanoor | 📲 WhatsApp 7305985779 only.
+- No price. Never write "3D design".
+- End with a question that invites comments, e.g.
+  "మీ ఇంట్లో ఏ దేవుని విగ్రహం ఉండాలని కోరుకుంటారు? కామెంట్ చేయండి 👇"
+  "Which deity would you like for your pooja room? Comment below 👇"
+- 5–8 hashtags: #SKSculpts #Tirupati #Tiruchanoor #DivineSculptures #CustomMementos #TempleArt
+  + 1–2 topic tags (#NewYear2027 for the New Year reel).
+
+New Year reel idea (for 1 Jan, if you want to schedule it yourself)
+- 10 s: slow reveal of your best-selling idol with diya light → text "నూతన సంవత్సర శుభాకాంక్షలు –
+  SK SCULPTS" → showroom shot with temple gopuram. Post at 7–8 PM or early morning wishes at 7 AM.
+  Question: "2027లో మీ ఇంటికి ఏ దేవుని రూపం తీసుకురావాలనుకుంటున్నారు? 👇"
+
+10) DATA SOURCES
+---------------------------------------------------------------------
+- Metricool planner (brand 8168149): OK – 0 posts on 31 Dec, 0 scheduled for 1 Jan.
+- Metricool analytics (Instagram reels, feed, account; Facebook reels; YouTube): OK, but 31 Dec not yet synced.
+- Windsor.ai for Social Media: FAILED – reads paused (Free plan: 1 account allowed, 3 connected).
